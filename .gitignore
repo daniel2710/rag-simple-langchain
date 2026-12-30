@@ -1,0 +1,12 @@
+# Entorno virtual
+venv/
+
+# Base de datos vectorial (se regenera al correr main.py)
+chroma/
+
+# Cachés de Python
+__pycache__/
+*.pyc
+
+# Secretos
+.env
